@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.env
+.env.local
+.env*.local
+.secrets/
+.amplify/
+amplify.local.json
+coverage/
+tsconfig.tsbuildinfo
+*.log
+.DS_Store

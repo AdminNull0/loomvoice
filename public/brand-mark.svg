@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" role="img" aria-label="LoomVoice Atelier Mark">
+  <title>LoomVoice Atelier Mark</title>
+  <rect width="36" height="36" rx="7" fill="#22395d"/>
+  <rect x="8" y="6" width="4" height="24" rx="1" fill="#f3ede0"/>
+  <rect x="16" y="6" width="4" height="24" rx="1" fill="#f3ede0"/>
+  <rect x="24" y="6" width="4" height="24" rx="1" fill="#f3ede0"/>
+  <rect x="5" y="10" width="26" height="4" rx="1" fill="#c79634"/>
+  <rect x="5" y="16" width="26" height="4" rx="2" fill="#b34b3b"/>
+  <rect x="5" y="22" width="26" height="4" rx="1" fill="#c79634"/>
+  <rect x="8" y="10" width="4" height="4" fill="#f3ede0"/>
+  <rect x="24" y="10" width="4" height="4" fill="#f3ede0"/>
+  <rect x="16" y="16" width="4" height="4" fill="#f3ede0"/>
+  <rect x="8" y="22" width="4" height="4" fill="#f3ede0"/>
+  <rect x="24" y="22" width="4" height="4" fill="#f3ede0"/>
+</svg>
